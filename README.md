@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/avatar.jpg" width="180" height="180" alt="Portrait of Malak Youssif">
+    <img src="./assets/card.png" width="100%" alt="Malak Youssif business card">
 </p>
 
 # Malak Youssif
