@@ -1,108 +1,84 @@
-<!--
-  Profile README for Malak Youssif
-  Keep this repository name identical to the GitHub username.
--->
-
-<div align="center">
-
-# Hi, I'm Malak Youssif 👋
-
-### Data Analytics & Business Intelligence | Exploring AI Automation
-
-**Turning data into clear insights and building smarter workflows.**
-
-<p>
-  <a href="https://www.linkedin.com/in/malakyoussif/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-6C63FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/youssifmalak19-byte">
-    <img src="https://img.shields.io/badge/GitHub-Portfolio-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+<p align="center">
+  <img src="./assets/avatar.jpg" width="180" height="180" alt="Portrait of Malak Youssif">
 </p>
 
-</div>
+# Malak Youssif
 
----
+**Data Analyst | Python, SQL & Business Intelligence | AI Automation**
 
-## 👩‍💻 About Me
+![Python](https://img.shields.io/badge/Python-295B81?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-374151?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&labelColor=24292F) ![Tableau](https://img.shields.io/badge/Tableau-2A5A77?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 
-I'm a **Business Information Systems student at Benha University** with a strong interest in Data Analytics, Business Intelligence, and AI-powered automation.
+I turn messy datasets into dashboards and reports people actually use. I work end to end, from cleaning and modelling the data to explaining what it means to whoever asked for it. I'm a final-year Business Information Systems student at Benha University.
 
-I enjoy exploring data, identifying patterns, building dashboards, and translating analysis into practical business insights. I'm also exploring workflow automation and API integrations to make repetitive processes more efficient.
+## Featured projects
 
-- 📊 Interested in **Data Analytics, BI, and business-focused problem solving**.
-- 🤖 Exploring **AI Automation, n8n, and API integrations**.
-- 🎓 Business Information Systems — Benha University (Expected graduation: 2027).
-- 👥 Data Analysis Co-Head at **GDG on Campus – BNU**, supporting a learning track for 200+ members.
+| Project | What it does |
+| :--- | :--- |
+| **[Healthcare Analytics Dashboard](https://github.com/youssifmalak19-byte/healthcare-analytics-dashboard)** · 2026 | NTI graduation team project using Synthea synthetic healthcare data. Includes data cleaning and modelling, a star schema, a Power BI report with DAX measures, Tableau dashboards, and a Python notebook. |
+| **[CBRE Real Estate Performance Dashboard](https://github.com/youssifmalak19-byte/cbre-real-estate-performance-dashboard)** · 2026 | Independent student project, not affiliated with CBRE. Uses Power Query for cleaning, DAX measures for Total Sales, ROI, and Sales Growth, and an interactive Power BI report with slicers, tooltips, and page navigation. |
 
-## 🧰 Tech Stack
+### More projects
 
-### Data Analytics & Programming
-<p>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-</p>
+- **World Bank Data Pipeline** · Python, API, SQLite · 2026: Working through a pipeline that pulls MENA indicators from the World Bank API, cleans and reshapes them with pandas, and loads them into SQLite for analysis. The starter includes a README, a data dictionary, and checks against five data-quality rules.
+- **Grocery Store and E-Commerce Sales Analysis** · SQL, Tableau · 2025: Used JOINs, subqueries, GROUP BY, and aggregates to analyze sales performance and customer behavior. Compared revenue by category and examined customer behavior in a Tableau dashboard.
+- **E-Commerce Analytics Dashboard** · Python, Pandas, Streamlit · 2026: Interactive dashboard that cleans and transforms e-commerce data and tracks sales performance, customer behavior, and KPIs through dynamic filters and charts.
+- **BMW Sales Dashboard** · Excel · 2026: Power Query, XLOOKUP, SUMIFS/COUNTIFS, PivotTables, and slicers.
+- **Computer Store Sales Analysis** · Python · 2025: Pandas, NumPy, Matplotlib, and Seaborn.
 
-### Business Intelligence & Visualization
-<p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-</p>
+## Technical skills
 
-### AI & Workflow Automation
-<p>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/APIs-222222?style=flat-square&logo=fastapi&logoColor=white" alt="APIs" />
-  <img src="https://img.shields.io/badge/AI_Workflows-6C63FF?style=flat-square&logo=openai&logoColor=white" alt="AI workflows" />
-</p>
+| Area | Skills |
+| :--- | :--- |
+| **Python & R** | Python (Pandas, NumPy, Matplotlib, Seaborn, Streamlit), R |
+| **SQL & Databases** | Joins, keys and relational concepts, grouping and filtering, subqueries, aggregations, database maintenance (ITI training), SQL Server Integration Services (SSIS), Analysis Services (SSAS), and Reporting Services (SSRS) |
+| **BI & Visualization** | Power BI (DAX measures, Power Query), interactive dashboards, KPI reporting, Tableau, Streamlit |
+| **Data Analysis** | Data cleaning, validation and data quality checks, EDA, data modeling, KPI reporting, statistical analysis (ITI training) |
+| **Excel** | PivotTables and PivotCharts, XLOOKUP/VLOOKUP, SUMIFS/COUNTIFS, Power Query, slicers, dashboards, data cleaning |
+| **AI & Automation** | AI-assisted workflow automation, prompt engineering, AI agents, AI workflows, LLM-assisted data analysis and reporting |
 
-## 📂 Featured Projects
+## Experience
 
-A selection of analytics projects focused on turning raw data into useful business insights. Project repositories and detailed case studies are being organized.
+### Data Analysis Co-Head & Instructor · GDG on Campus, BNU
+*Sep 2026 to present*
 
-| Project | Tools | Focus |
-|---|---|---|
-| Healthcare Analytics Dashboard | Power BI, Tableau | Healthcare costs, claims, and performance |
-| Real Estate Analytics Dashboard | Power BI, DAX, Power Query | Sales performance and real estate insights |
-| Retail Banking Analytics | Tableau | Loan portfolio and banking KPIs |
-| Food Mart Analysis | Excel, Power Query, Power Pivot, DAX | Sales, returns, products, and customer analysis |
-| BMW Sales Dashboard | Excel | Sales trends and business performance |
-| E-Commerce Analytics | Python, Pandas, Streamlit | Exploratory analysis and interactive insights |
-| Banking Analytics | SQL, Power BI | Data querying and business reporting |
+- Personally taught seven SQL sessions in a 36-session data analysis curriculum covering Excel, SQL, Power BI, and Python for a community of 200+ members.
+- Co-lead the team that planned the track roadmap and curriculum. Write learning materials, assignments, and projects.
+- Review members' assignments and guide them through projects and business-case discussions.
 
-## 🤖 AI Automation Focus
+### Innovation Area · Course training
+*Organizer / Team Leader, Nasr City branch (Jan to Mar 2026); Sales Representative (Nov 2025 to Feb 2026)*
 
-I'm expanding my portfolio beyond dashboards and traditional analysis by exploring practical automation use cases:
+- Ran the branch day to day for about 70 students and seven instructors, including scheduling, session operations, and follow-up.
+- Tracked session-fee collections, kept records accurate, transferred collections to the company owner, and paid workspace rent from collected funds.
+- Coordinated instructors and students daily and assigned tasks across the team.
 
-- Workflow automation with **n8n**.
-- Connecting services through **APIs and webhooks**.
-- AI-assisted workflows for repetitive business tasks.
-- Data preparation and reporting automation.
+### Telesales Agent · Orange
+*Aug to Dec 2024*
 
-*Hands-on automation case studies will be added here as they are completed and documented.*
+- Handled high-volume customer interactions, identifying needs and recommending suitable products.
+- Maintained accurate customer records while meeting performance and sales targets.
 
-## 🎓 Education & Community
+## Education
 
-- **B.Com in Business Information Systems** — Benha University | Expected 2027
-- **Data Analytics** — National Telecommunication Institute (NTI)
-- **Data Analytics & Business Intelligence** — Information Technology Institute (ITI)
-- **Data Analysis Co-Head** — GDG on Campus, BNU
+**Bachelor of Commerce, Business Information Systems** · Benha University  
+2023 to expected June 2027 · GPA: 3.47/4.0
 
-At GDG on Campus, I help co-lead a six-member team delivering a Data Analysis learning track for 200+ members, covering Excel, SQL, Power BI, and Python.
+## Training & certifications
 
-## 📫 Let's Connect
+**384 hours of data analytics training across ITI and NTI.**
 
-- **LinkedIn:** [linkedin.com/in/malakyoussif](https://www.linkedin.com/in/malakyoussif)
-- **GitHub:** [github.com/youssifmalak19-byte](https://github.com/youssifmalak19-byte)
+| Program | Year |
+| :--- | :--- |
+| ITI: Data Analytics and BI (144 hours) | 2026 |
+| NTI: Advanced Data Analytics (120 hours) | 2026 |
+| NTI: Data Analytics (120 hours) | 2025 |
+| Deloitte: Data Analytics Job Simulation (Forage, virtual) | 2026 |
+| CIB: Summer Internship Program, Generative AI | July 2026 |
+| DataCamp: Introduction to Python | 2026 |
+| GDG on Campus, BNU: AI Track (member) | 2026 |
+| Alpha ASU: Marketing (student activity, member) | 2026 |
 
----
+## Languages & contact
 
-<div align="center">
-
-*Always learning. Always building. Always looking for better ways to turn data into impact.*
-
-</div>
+**Arabic:** Fluent · **English:** Professional Working Proficiency  
+[Connect with me on LinkedIn](https://www.linkedin.com/in/malakyoussif)
